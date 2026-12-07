@@ -1,0 +1,353 @@
+{
+ "messages": {
+  "2": {
+   "name": "PlayerNotFound",
+   "en": "Player not found.",
+   "pt": "Jogador não encontrado."
+  },
+  "10": {
+   "name": "IdleWarning",
+   "en": "You've been idle for {0} minutes and will be disconnected in one minute.",
+   "pt": "Você está inativo há {0} minutos e será desconectado em um minuto."
+  },
+  "12": {
+   "name": "CantSpeak",
+   "en": null,
+   "pt": null
+  },
+  "13": {
+   "name": "Exhausted",
+   "en": "You are exhausted.",
+   "pt": "Você está exausto."
+  },
+  "14": {
+   "name": "NoBattle",
+   "en": "You cannot do this while in a fight.",
+   "pt": "Você não pode fazer isso durante um combate."
+  },
+  "20": {
+   "name": "NotEnoughCapacity",
+   "en": null,
+   "pt": null
+  },
+  "21": {
+   "name": "NotEnoughRoom",
+   "en": "There is not enough room.",
+   "pt": "Não há espaço suficiente."
+  },
+  "24": {
+   "name": "CookingFailed",
+   "en": null,
+   "pt": null
+  },
+  "25": {
+   "name": "ForgingFailed",
+   "en": null,
+   "pt": null
+  },
+  "30": {
+   "name": "CantEquip",
+   "en": "You cannot equip this object there.",
+   "pt": "Você não pode equipar este objeto aí."
+  },
+  "31": {
+   "name": "CantThrow",
+   "en": null,
+   "pt": null
+  },
+  "33": {
+   "name": "CantStore",
+   "en": "Your depot is full.\nRemove items or purchase extra depot space.",
+   "pt": "Seu depósito está cheio.\nRemova itens ou compre espaço extra no depósito."
+  },
+  "40": {
+   "name": "JustLearn",
+   "en": "Learned spell: {0}.",
+   "pt": "Feitiço aprendido: {0}."
+  },
+  "41": {
+   "name": "CantLearn",
+   "en": "You've already learned this spell.",
+   "pt": "Você já aprendeu este feitiço."
+  },
+  "42": {
+   "name": "CantCast",
+   "en": "Sorry, you must learn this spell first.",
+   "pt": "Desculpe, você precisa aprender este feitiço primeiro."
+  },
+  "52": {
+   "name": "NotInPz",
+   "en": null,
+   "pt": null
+  },
+  "54": {
+   "name": "CantEnterPz",
+   "en": null,
+   "pt": null
+  },
+  "55": {
+   "name": "Cooldown",
+   "en": null,
+   "pt": null
+  },
+  "56": {
+   "name": "MinLevel",
+   "en": null,
+   "pt": null
+  },
+  "60": {
+   "name": "NotEnoughMana",
+   "en": null,
+   "pt": null
+  },
+  "62": {
+   "name": "HotkeyInfo",
+   "en": null,
+   "pt": null
+  },
+  "63": {
+   "name": "HotkeyNotFound",
+   "en": null,
+   "pt": null
+  },
+  "64": {
+   "name": "LootedInformation",
+   "en": null,
+   "pt": null
+  },
+  "65": {
+   "name": "DepotInbox",
+   "en": null,
+   "pt": null
+  },
+  "70": {
+   "name": "ChestFound",
+   "en": null,
+   "pt": null
+  },
+  "71": {
+   "name": "ChestEmpty",
+   "en": "The chest is empty.",
+   "pt": "O baú está vazio."
+  },
+  "73": {
+   "name": "ChestMinLevel",
+   "en": "The chest is sealed.\nYou need more levels to open it.",
+   "pt": "O baú está selado.\nVocê precisa de mais níveis para abri-lo."
+  },
+  "75": {
+   "name": "ChestRequirement",
+   "en": "The chest is locked.",
+   "pt": "O baú está trancado."
+  },
+  "76": {
+   "name": "DoorRequirement",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada."
+  },
+  "77": {
+   "name": "LeverRequirement",
+   "en": "The lever won't budge.",
+   "pt": "A alavanca não se move."
+  },
+  "78": {
+   "name": "ToolRequirement",
+   "en": "You lack the needed tool.",
+   "pt": "Você não tem a ferramenta necessária."
+  },
+  "79": {
+   "name": "LevelRequirement",
+   "en": "The door is sealed.\nYou need level {0} to open it.",
+   "pt": "A porta está selada.\nVocê precisa de nível {0} para abri-la."
+  },
+  "80": {
+   "name": "NotSkilledToLearn",
+   "en": "You are not skilled enough to learn this spell.",
+   "pt": "Você não tem habilidade suficiente para aprender este feitiço."
+  },
+  "81": {
+   "name": "NotSkilledToCast",
+   "en": "You are not skilled enough to cast this spell.",
+   "pt": "Você não tem habilidade suficiente para lançar este feitiço."
+  },
+  "90": {
+   "name": "LevelUp",
+   "en": "You advanced from level {0} to level {1}.{2}",
+   "pt": "Você avançou do nível {0} para o nível {1}.{2}"
+  },
+  "91": {
+   "name": "ChangeTemple",
+   "en": "New spawn point set.",
+   "pt": "Novo ponto de renascimento definido."
+  },
+  "92": {
+   "name": "Rescued",
+   "en": null,
+   "pt": null
+  },
+  "107": {
+   "name": "PartyLooted",
+   "en": null,
+   "pt": null
+  },
+  "110": {
+   "name": "ReportReceived",
+   "en": "Your report has been received.\nThanks for your support.",
+   "pt": "Sua denúncia foi recebida.\nObrigado pelo apoio."
+  },
+  "111": {
+   "name": "ReportFailed",
+   "en": "Sorry, your report couldn't be sent.\nPlease, try again later.",
+   "pt": "Desculpe, sua denúncia não pôde ser enviada.\nPor favor, tente novamente mais tarde."
+  },
+  "120": {
+   "name": "FindPerson",
+   "en": null,
+   "pt": null
+  },
+  "121": {
+   "name": "Toggled",
+   "en": null,
+   "pt": null
+  },
+  "140": {
+   "name": "Rented",
+   "en": null,
+   "pt": null
+  },
+  "141": {
+   "name": "TooMany",
+   "en": null,
+   "pt": null
+  },
+  "142": {
+   "name": "NotEnoughGold",
+   "en": null,
+   "pt": null
+  },
+  "143": {
+   "name": "OutOfWindow",
+   "en": null,
+   "pt": null
+  },
+  "144": {
+   "name": "CantEnter",
+   "en": null,
+   "pt": null
+  },
+  "145": {
+   "name": "Guests",
+   "en": null,
+   "pt": null
+  },
+  "146": {
+   "name": "Left",
+   "en": null,
+   "pt": null
+  },
+  "147": {
+   "name": "RunningOut",
+   "en": null,
+   "pt": null
+  },
+  "150": {
+   "name": "Accepted",
+   "en": null,
+   "pt": null
+  },
+  "151": {
+   "name": "Cancelled",
+   "en": null,
+   "pt": null
+  },
+  "152": {
+   "name": "Failed",
+   "en": null,
+   "pt": null
+  },
+  "160": {
+   "name": "ListFull",
+   "en": null,
+   "pt": null
+  },
+  "161": {
+   "name": "CantAdd",
+   "en": null,
+   "pt": null
+  },
+  "162": {
+   "name": "Added",
+   "en": null,
+   "pt": null
+  },
+  "163": {
+   "name": "CantRemove",
+   "en": null,
+   "pt": null
+  },
+  "164": {
+   "name": "Removed",
+   "en": null,
+   "pt": null
+  },
+  "239": {
+   "name": "ServerWritten",
+   "en": null,
+   "pt": null
+  },
+  "243": {
+   "name": "PlayerBanned",
+   "en": "Your character is banned.\nReach out to a community manager for more information.",
+   "pt": "Seu personagem está banido.\nEntre em contato com um gerente de comunidade para mais informações."
+  },
+  "244": {
+   "name": "PlayerBannedUntil",
+   "en": "Your character is banned until\n{0} UTC\nReach out to a community manager for more information.",
+   "pt": "Seu personagem está banido até\n{0} UTC\nEntre em contato com um gerente de comunidade para mais informações."
+  },
+  "246": {
+   "name": "ServiceDisabled",
+   "en": "Disconnected from server.",
+   "pt": "Desconectado do servidor."
+  },
+  "251": {
+   "name": "Broadcast",
+   "en": null,
+   "pt": null
+  },
+  "252": {
+   "name": "QueueIndex",
+   "en": "Server is full.\nYou are placed at position #{0} in the queue.",
+   "pt": "Servidor está cheio.\nVocê está na posição #{0} na fila."
+  },
+  "253": {
+   "name": "ServerFull",
+   "en": "Server is full.\nPlease, try again later.",
+   "pt": "Servidor está cheio.\nPor favor, tente novamente mais tarde."
+  },
+  "254": {
+   "name": "YouAreFull",
+   "en": "You are full.",
+   "pt": "Você está cheio."
+  },
+  "255": {
+   "name": "YouAreDead",
+   "en": "You are dead.",
+   "pt": "Você está morto."
+  }
+ },
+ "speech": {
+  "CharSays": {
+   "en": "says",
+   "pt": "diz"
+  },
+  "CharYells": {
+   "en": "yells",
+   "pt": "grita"
+  },
+  "CharWhispers": {
+   "en": "whispers",
+   "pt": "sussurra"
+  }
+ }
+}
