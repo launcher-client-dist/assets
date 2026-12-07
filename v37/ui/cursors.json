@@ -1,0 +1,1 @@
+{"size":[32,32],"plain":{"drag":"hand_closed","resizeV":"resize_v","resizeH":"resize_h"},"glove":{"normal":"glove","drag":"glove_closed","resize":"glove_resize"},"hot":{"resize_v":[0,0],"resize_h":[0,0],"hand":[16,16],"hand_closed":[16,16],"arrow":[1,1],"glove":[0,2],"glove_leather":[4,0],"glove_leather_closed":[16,16],"glove_resize":[0,0],"glove_closed":[16,16]}}
