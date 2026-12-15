@@ -1,0 +1,423 @@
+{
+ "messages": {
+  "2": {
+   "name": "PlayerNotFound",
+   "en": "Player not found.",
+   "pt": "Jogador não encontrado.",
+   "zh": "未找到该玩家。"
+  },
+  "10": {
+   "name": "IdleWarning",
+   "en": "You've been idle for {0} minutes and will be disconnected in one minute.",
+   "pt": "Você está inativo há {0} minutos e será desconectado em um minuto.",
+   "zh": "你已空闲{0}分钟，将在一分钟后断开连接。"
+  },
+  "12": {
+   "name": "CantSpeak",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "13": {
+   "name": "Exhausted",
+   "en": "You are exhausted.",
+   "pt": "Você está exausto.",
+   "zh": "你已筋疲力尽。"
+  },
+  "14": {
+   "name": "NoBattle",
+   "en": "You cannot do this while in a fight.",
+   "pt": "Você não pode fazer isso durante um combate.",
+   "zh": "战斗中无法这样做。"
+  },
+  "20": {
+   "name": "NotEnoughCapacity",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "21": {
+   "name": "NotEnoughRoom",
+   "en": "There is not enough room.",
+   "pt": "Não há espaço suficiente.",
+   "zh": "空间不足。"
+  },
+  "24": {
+   "name": "CookingFailed",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "25": {
+   "name": "ForgingFailed",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "30": {
+   "name": "CantEquip",
+   "en": "You cannot equip this object there.",
+   "pt": "Você não pode equipar este objeto aí.",
+   "zh": "你不能把这件物品装备在那里。"
+  },
+  "31": {
+   "name": "CantThrow",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "33": {
+   "name": "CantStore",
+   "en": "Your depot is full.\nRemove items or purchase extra depot space.",
+   "pt": "Seu depósito está cheio.\nRemova itens ou compre espaço extra no depósito.",
+   "zh": "你的仓库已满。\n请清理物品，或购买额外的仓库空间。"
+  },
+  "40": {
+   "name": "JustLearn",
+   "en": "Learned spell: {0}.",
+   "pt": "Feitiço aprendido: {0}.",
+   "zh": "已学会法术：{0}。"
+  },
+  "41": {
+   "name": "CantLearn",
+   "en": "You've already learned this spell.",
+   "pt": "Você já aprendeu este feitiço.",
+   "zh": "你已经学过这个法术了。"
+  },
+  "42": {
+   "name": "CantCast",
+   "en": "Sorry, you must learn this spell first.",
+   "pt": "Desculpe, você precisa aprender este feitiço primeiro.",
+   "zh": "抱歉，你必须先学会这个法术。"
+  },
+  "52": {
+   "name": "NotInPz",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "54": {
+   "name": "CantEnterPz",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "55": {
+   "name": "Cooldown",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "56": {
+   "name": "MinLevel",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "60": {
+   "name": "NotEnoughMana",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "62": {
+   "name": "HotkeyInfo",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "63": {
+   "name": "HotkeyNotFound",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "64": {
+   "name": "LootedInformation",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "65": {
+   "name": "DepotInbox",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "70": {
+   "name": "ChestFound",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "71": {
+   "name": "ChestEmpty",
+   "en": "The chest is empty.",
+   "pt": "O baú está vazio.",
+   "zh": "箱子是空的。"
+  },
+  "73": {
+   "name": "ChestMinLevel",
+   "en": "The chest is sealed.\nYou need more levels to open it.",
+   "pt": "O baú está selado.\nVocê precisa de mais níveis para abri-lo.",
+   "zh": "箱子被封住了。\n你需要更高的等级才能打开。"
+  },
+  "75": {
+   "name": "ChestRequirement",
+   "en": "The chest is locked.",
+   "pt": "O baú está trancado.",
+   "zh": "箱子锁着。"
+  },
+  "76": {
+   "name": "DoorRequirement",
+   "en": "The door is locked.",
+   "pt": "A porta está trancada.",
+   "zh": "门锁着。"
+  },
+  "77": {
+   "name": "LeverRequirement",
+   "en": "The lever won't budge.",
+   "pt": "A alavanca não se move.",
+   "zh": "拉杆纹丝不动。"
+  },
+  "78": {
+   "name": "ToolRequirement",
+   "en": "You lack the needed tool.",
+   "pt": "Você não tem a ferramenta necessária.",
+   "zh": "你缺少所需的工具。"
+  },
+  "79": {
+   "name": "LevelRequirement",
+   "en": "The door is sealed.\nYou need level {0} to open it.",
+   "pt": "A porta está selada.\nVocê precisa de nível {0} para abri-la.",
+   "zh": "门被封住了。\n你需要达到{0}级才能打开。"
+  },
+  "80": {
+   "name": "NotSkilledToLearn",
+   "en": "You are not skilled enough to learn this spell.",
+   "pt": "Você não tem habilidade suficiente para aprender este feitiço.",
+   "zh": "你的武技不足，无法学习这个法术。"
+  },
+  "81": {
+   "name": "NotSkilledToCast",
+   "en": "You are not skilled enough to cast this spell.",
+   "pt": "Você não tem habilidade suficiente para lançar este feitiço.",
+   "zh": "你的武技不足，无法施放这个法术。"
+  },
+  "90": {
+   "name": "LevelUp",
+   "en": "You advanced from level {0} to level {1}.{2}",
+   "pt": "Você avançou do nível {0} para o nível {1}.{2}",
+   "zh": "你从{0}级升到了{1}级。{2}"
+  },
+  "91": {
+   "name": "ChangeTemple",
+   "en": "New spawn point set.",
+   "pt": "Novo ponto de renascimento definido.",
+   "zh": "已设置新的出生点。"
+  },
+  "92": {
+   "name": "Rescued",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "107": {
+   "name": "PartyLooted",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "110": {
+   "name": "ReportReceived",
+   "en": "Your report has been received.\nThanks for your support.",
+   "pt": "Sua denúncia foi recebida.\nObrigado pelo apoio.",
+   "zh": "已收到你的举报。\n感谢你的支持。"
+  },
+  "111": {
+   "name": "ReportFailed",
+   "en": "Sorry, your report couldn't be sent.\nPlease, try again later.",
+   "pt": "Desculpe, sua denúncia não pôde ser enviada.\nPor favor, tente novamente mais tarde.",
+   "zh": "抱歉，你的举报未能发送。\n请稍后再试。"
+  },
+  "120": {
+   "name": "FindPerson",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "121": {
+   "name": "Toggled",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "140": {
+   "name": "Rented",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "141": {
+   "name": "TooMany",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "142": {
+   "name": "NotEnoughGold",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "143": {
+   "name": "OutOfWindow",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "144": {
+   "name": "CantEnter",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "145": {
+   "name": "Guests",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "146": {
+   "name": "Left",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "147": {
+   "name": "RunningOut",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "150": {
+   "name": "Accepted",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "151": {
+   "name": "Cancelled",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "152": {
+   "name": "Failed",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "160": {
+   "name": "ListFull",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "161": {
+   "name": "CantAdd",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "162": {
+   "name": "Added",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "163": {
+   "name": "CantRemove",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "164": {
+   "name": "Removed",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "239": {
+   "name": "ServerWritten",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "243": {
+   "name": "PlayerBanned",
+   "en": "Your character is banned.\nReach out to a community manager for more information.",
+   "pt": "Seu personagem está banido.\nEntre em contato com um gerente de comunidade para mais informações.",
+   "zh": "你的角色已被封禁。\n如需了解详情，请联系社区管理员。"
+  },
+  "244": {
+   "name": "PlayerBannedUntil",
+   "en": "Your character is banned until\n{0} UTC\nReach out to a community manager for more information.",
+   "pt": "Seu personagem está banido até\n{0} UTC\nEntre em contato com um gerente de comunidade para mais informações.",
+   "zh": "你的角色已被封禁，直到\n{0} UTC\n如需了解详情，请联系社区管理员。"
+  },
+  "246": {
+   "name": "ServiceDisabled",
+   "en": "Disconnected from server.",
+   "pt": "Desconectado do servidor.",
+   "zh": "与服务器断开连接。"
+  },
+  "251": {
+   "name": "Broadcast",
+   "en": null,
+   "pt": null,
+   "zh": null
+  },
+  "252": {
+   "name": "QueueIndex",
+   "en": "Server is full.\nYou are placed at position #{0} in the queue.",
+   "pt": "Servidor está cheio.\nVocê está na posição #{0} na fila.",
+   "zh": "服务器已满。\n你在队列中排第{0}位。"
+  },
+  "253": {
+   "name": "ServerFull",
+   "en": "Server is full.\nPlease, try again later.",
+   "pt": "Servidor está cheio.\nPor favor, tente novamente mais tarde.",
+   "zh": "服务器已满。\n请稍后再试。"
+  },
+  "254": {
+   "name": "YouAreFull",
+   "en": "You are full.",
+   "pt": "Você está cheio.",
+   "zh": "你已经吃饱了。"
+  },
+  "255": {
+   "name": "YouAreDead",
+   "en": "You are dead.",
+   "pt": "Você está morto.",
+   "zh": "你已死亡。"
+  }
+ },
+ "speech": {
+  "CharSays": {
+   "en": "says",
+   "pt": "diz",
+   "zh": "说"
+  },
+  "CharYells": {
+   "en": "yells",
+   "pt": "grita",
+   "zh": "喊道"
+  },
+  "CharWhispers": {
+   "en": "whispers",
+   "pt": "sussurra",
+   "zh": "低语"
+  }
+ }
+}
