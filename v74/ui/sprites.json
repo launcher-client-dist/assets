@@ -1,0 +1,327 @@
+{
+ "bracket": {
+  "border_trbl": [
+   5,
+   1,
+   5,
+   1
+  ],
+  "size": [
+   5,
+   13
+  ],
+  "sprite": "UIElement 8"
+ },
+ "button": {
+  "border_trbl": [
+   6,
+   3,
+   5,
+   3
+  ],
+  "size": [
+   12,
+   12
+  ],
+  "sprite": "UIElement 6"
+ },
+ "button_gold": {
+  "border_trbl": [
+   5,
+   5,
+   7,
+   5
+  ],
+  "size": [
+   14,
+   14
+  ],
+  "sprite": "UIElement 12"
+ },
+ "button_red": {
+  "border_trbl": [
+   6,
+   3,
+   5,
+   3
+  ],
+  "size": [
+   12,
+   12
+  ],
+  "sprite": "UIElement 15"
+ },
+ "checkbox": {
+  "border_trbl": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "size": [
+   10,
+   10
+  ],
+  "sprite": "UIElement 16"
+ },
+ "close": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   11,
+   12
+  ],
+  "sprite": "Interface_1"
+ },
+ "compass_e": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   6,
+   7
+  ],
+  "sprite": "Interface 1_122"
+ },
+ "compass_n": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   6,
+   7
+  ],
+  "sprite": "Interface 1_120"
+ },
+ "compass_s": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   6,
+   7
+  ],
+  "sprite": "Interface 1_119"
+ },
+ "compass_w": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   7,
+   7
+  ],
+  "sprite": "Interface 1_121"
+ },
+ "field": {
+  "border_trbl": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "size": [
+   8,
+   8
+  ],
+  "sprite": "UIElement 4"
+ },
+ "frame": {
+  "border_trbl": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "size": [
+   8,
+   8
+  ],
+  "sprite": "UIElement 2"
+ },
+ "orb_health": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   21,
+   21
+  ],
+  "sprite": "Interface 1_127"
+ },
+ "orb_mana": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   21,
+   21
+  ],
+  "sprite": "Interface 1_128"
+ },
+ "panel": {
+  "border_trbl": [
+   6,
+   3,
+   5,
+   3
+  ],
+  "size": [
+   12,
+   12
+  ],
+  "sprite": "UIElement 6"
+ },
+ "plus": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   11,
+   12
+  ],
+  "sprite": "Interface_41"
+ },
+ "scroll_thumb": {
+  "border_trbl": [
+   6,
+   2,
+   5,
+   2
+  ],
+  "size": [
+   8,
+   12
+  ],
+  "sprite": "UIElement 5"
+ },
+ "select": {
+  "border_trbl": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "size": [
+   8,
+   8
+  ],
+  "sprite": "UIElement 11"
+ },
+ "separator": {
+  "border_trbl": [
+   5,
+   5,
+   0,
+   5
+  ],
+  "size": [
+   13,
+   7
+  ],
+  "sprite": "UIElement 14"
+ },
+ "slot": {
+  "border_trbl": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "size": [
+   8,
+   8
+  ],
+  "sprite": "UIElement 3"
+ },
+ "tab": {
+  "border_trbl": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "size": [
+   8,
+   8
+  ],
+  "sprite": "UIElement 10"
+ },
+ "well": {
+  "border_trbl": [
+   4,
+   8,
+   7,
+   3
+  ],
+  "size": [
+   12,
+   12
+  ],
+  "sprite": "UIElement 13"
+ },
+ "win_close": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   11,
+   12
+  ],
+  "sprite": "Interface_4"
+ },
+ "win_icon": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   11,
+   12
+  ],
+  "sprite": "Interface_26"
+ },
+ "win_min": {
+  "border_trbl": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "size": [
+   11,
+   12
+  ],
+  "sprite": "Interface_5"
+ }
+}
